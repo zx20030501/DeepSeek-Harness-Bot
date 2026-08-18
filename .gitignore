@@ -1,0 +1,9 @@
+node_modules/
+coverage/
+.dsh-botmesh/
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
+
